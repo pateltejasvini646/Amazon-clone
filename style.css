@@ -1,281 +1,35 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    width: 100%;
-}
-
-body {
-    width: 100%;
-    min-width: 0;
-    font-family: Arial, sans-serif;
-    background: #e3e6e6;
-    overflow-x: auto;
-}
-
-/* HEADER */
-
-.navbar {
-    width: 100%;
-    min-height: 65px;
-    background: #131921;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    padding: 6px 10px;
-}
-
-.logo {
-    flex: 0 0 9%;
-    min-width: 0;
-}
-
-.logo img {
-    width: 100%;
-    max-height: 48px;
-    object-fit: contain;
-}
-
-.delivery,
-.nav-text {
-    display: flex;
-    flex-direction: column;
-    white-space: nowrap;
-    font-size: clamp(6px, 1vw, 13px);
-}
-
-.search {
-    display: flex;
-    flex: 1;
-    min-width: 0;
-    height: 38px;
-}
-
-.search select {
-    width: 38px;
-    border: none;
-    background: #e6e6e6;
-    font-size: 11px;
-}
-
-.search input {
-    width: 100%;
-    min-width: 0;
-    border: none;
-    padding: 5px;
-    font-size: clamp(8px, 1.1vw, 15px);
-}
-
-.search button {
-    width: 35px;
-    border: none;
-    background: #febd69;
-    font-size: 15px;
-}
-
-.cart {
-    white-space: nowrap;
-    font-size: clamp(8px, 1.2vw, 16px);
-}
-
-/* SECOND NAVBAR */
-
-.panel {
-    min-height: 40px;
-    background: #232f3e;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 8px 15px;
-    white-space: nowrap;
-    font-size: clamp(7px, 1.1vw, 15px);
+.fun-zone-banner {
+    position: relative;
     overflow: hidden;
 }
 
-/* FIVE BANNERS IN ONE ROW */
-
-.banner-row {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 8px;
-    padding: 8px;
-    background: white;
-}
-
-.banner {
-    width: 100%;
-    min-width: 0;
-    aspect-ratio: 0.66 / 1;
-    overflow: hidden;
-    border-radius: 8px;
-    background: #ddd;
-}
-
-.banner img,
-.banner video {
-    display: block;
+.fun-zone-banner video {
     width: 100%;
     height: 100%;
+    display: block;
     object-fit: cover;
 }
 
-/* PRODUCT CARDS */
-
-.product-grid {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 10px;
-    padding: 10px;
+.fun-zone-text {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    z-index: 2;
+    pointer-events: none;
 }
 
-.product-card {
-    min-width: 0;
-    background: white;
-    padding: 10px;
-    overflow: hidden;
+.fun-zone-text h2 {
+    color: #000;
+    font-size: clamp(9px, 1.8vw, 28px);
+    font-weight: 800;
+    line-height: 1.1;
 }
 
-.product-card h2 {
-    font-size: clamp(8px, 1.7vw, 24px);
-    line-height: 1.2;
-    margin-bottom: 10px;
-}
-
-.product-card img {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
-    object-fit: contain;
-}
-
-.product-card p {
-    color: #007185;
-    font-size: clamp(7px, 1vw, 14px);
-    margin-top: 8px;
-}
-
-/* FOOTER */
-
-.back-top {
-    background: #37475a;
-    color: white;
-    text-align: center;
-    padding: 12px;
-    font-size: 13px;
-}
-
-.footer-content {
-    background: #232f3e;
-    color: white;
-    text-align: center;
-    padding: 25px 10px;
-}
-
-/* TABLETS */
-
-@media (min-width: 600px) and (max-width: 1024px) {
-    .navbar {
-        gap: 6px;
-        padding: 5px;
-    }
-
-    .banner-row {
-        gap: 5px;
-        padding: 5px;
-    }
-
-    .product-grid {
-        gap: 6px;
-        padding: 6px;
-    }
-
-    .product-card {
-        padding: 7px;
-    }
-}
-
-/* MOBILE PHONES */
-
-@media (max-width: 599px) {
-    .navbar {
-        min-height: 48px;
-        gap: 4px;
-        padding: 4px;
-    }
-
-    .logo {
-        flex-basis: 10%;
-    }
-
-    .logo img {
-        max-height: 30px;
-    }
-
-    .delivery,
-    .nav-text {
-        font-size: 6px;
-    }
-
-    .search {
-        height: 27px;
-    }
-
-    .search select {
-        width: 25px;
-        font-size: 7px;
-    }
-
-    .search button {
-        width: 22px;
-        font-size: 10px;
-    }
-
-    .cart {
-        font-size: 7px;
-    }
-
-    .panel {
-        min-height: 30px;
-        gap: 7px;
-        padding: 6px;
-        font-size: 7px;
-    }
-
-    .banner-row {
-        gap: 3px;
-        padding: 4px;
-    }
-
-    .banner {
-        border-radius: 4px;
-    }
-
-    .product-grid {
-        gap: 4px;
-        padding: 4px;
-    }
-
-    .product-card {
-        padding: 4px;
-    }
-
-    .product-card h2 {
-        font-size: 8px;
-        margin-bottom: 5px;
-    }
-
-    .product-card p {
-        font-size: 7px;
-        margin-top: 4px;
-    }
+.fun-zone-text h3 {
+    color: #ffdf00;
+    font-size: clamp(9px, 1.5vw, 23px);
+    font-weight: 900;
+    font-style: italic;
+    margin-top: 5px;
 }
