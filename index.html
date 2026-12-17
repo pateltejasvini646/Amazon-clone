@@ -3,265 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Amazon-inspired shopping homepage UI built with HTML and CSS.">
-
-    <title>Amazon - Shopping Homepage</title>
-
+    <title>Amazon Clone</title>
     <link rel="stylesheet" href="style.css">
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        crossorigin="anonymous"
-        referrerpolicy="no-referrer"
-    >
 </head>
-
 <body>
 
     <!-- HEADER -->
-    <header>
-        <div class="navbar">
-
-            <div class="nav-logo border">
-                <div class="logo"></div>
-            </div>
-
-            <div class="nav-address border">
-                <p class="add-first">Deliver to</p>
-                <div class="add-icon">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <p class="add-second">India</p>
-                </div>
-            </div>
-
-            <div class="nav-search">
-                <select class="search-select" aria-label="Search category">
-                    <option>All</option>
-                </select>
-
-                <input
-                    type="text"
-                    placeholder="Search Amazon"
-                    class="search-input"
-                    aria-label="Search Amazon"
-                >
-
-                <div class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-            </div>
-
-            <div class="nav-signin border">
-                <p><span>Hello, sign in</span></p>
-                <p class="nav-second">Account & lists</p>
-            </div>
-
-            <div class="nav-return border">
-                <p><span>Returns</span></p>
-                <p class="nav-second">& Orders</p>
-            </div>
-
-            <div class="nav-cart">
-                <i class="fa-solid fa-cart-shopping"></i>
-                Cart
-            </div>
-
+    <header class="navbar">
+        <div class="logo">
+            <img src="amazon-logo-1.webp" alt="Amazon">
         </div>
 
-        <!-- SECOND NAVIGATION PANEL -->
-        <div class="panel">
-
-            <div class="panel-all">
-                <i class="fa-solid fa-bars"></i>
-                All
-            </div>
-
-            <div class="panel-ops">
-                <p>Today's Deals</p>
-                <p>Customer Service</p>
-                <p>Registry</p>
-                <p>Gift Cards</p>
-                <p>Sell</p>
-            </div>
-
-            <div class="panel-deals">
-                Shop deals in Electronics
-            </div>
-
+        <div class="delivery">
+            <small>Deliver to</small>
+            <strong>📍 India</strong>
         </div>
+
+        <div class="search">
+            <select>
+                <option>All</option>
+            </select>
+            <input type="text" placeholder="Search Amazon">
+            <button>🔍</button>
+        </div>
+
+        <div class="nav-text">
+            <small>Hello, sign in</small>
+            <strong>Account & Lists</strong>
+        </div>
+
+        <div class="nav-text">
+            <small>Returns</small>
+            <strong>& Orders</strong>
+        </div>
+
+        <div class="cart">🛒 Cart</div>
     </header>
 
+    <!-- SECOND NAVBAR -->
+    <nav class="panel">
+        <span>☰ All</span>
+        <span>Today's Deals</span>
+        <span>Customer Service</span>
+        <span>Registry</span>
+        <span>Gift Cards</span>
+        <span>Sell</span>
+        <strong>Shop deals in Electronics</strong>
+    </nav>
 
-    <!-- HERO SECTION -->
-    <section class="hero-section">
+    <!-- FIVE BANNERS -->
+    <main>
+        <section class="banner-row">
 
-        <div class="hero-image1 hero-slide"></div>
-
-        <div class="hero-image2 hero-slide"></div>
-
-        <div class="hero-image3 hero-slide"></div>
-
-        <video class="hero-video hero-slide" autoplay muted loop playsinline>
-            <source src="herovideo.mp4" type="video/mp4">
-        </video>
-
-        <div class="video-container2 hero-slide">
-
-            <video class="hero-video2" autoplay muted loop playsinline>
-                <source src="herovideo2.mp4" type="video/mp4">
-            </video>
-
-            <div class="video-text">
-                <h1>Win up to<br>₹300 back</h1>
-                <h3>FUN ZONE</h3>
+            <div class="banner">
+                <img src="heroimage1.jpg" alt="Featured Finds">
             </div>
 
-        </div>
+            <div class="banner">
+                <img src="heroimage2.jpg" alt="Deals in spotlight">
+            </div>
 
-    </section>
+            <div class="banner">
+                <img src="heroimage3.avif" alt="Home offers">
+            </div>
 
+            <div class="banner">
+                <video autoplay muted loop playsinline>
+                    <source src="herovideo.mp4" type="video/mp4">
+                </video>
+            </div>
 
-    <!-- SHOP SECTION -->
-    <main class="shop-section">
+            <div class="banner">
+                <video autoplay muted loop playsinline>
+                    <source src="herovideo2.mp4" type="video/mp4">
+                </video>
+            </div>
 
-        <div class="box">
-            <div class="box-content">
+        </section>
+
+        <!-- PRODUCT CARDS -->
+        <section class="product-grid">
+
+            <div class="product-card">
                 <h2>Health & Personal Care</h2>
-                <div class="box-image" style="background-image: url('image1.webp');"></div>
+                <img src="image1.webp" alt="Health and personal care">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
+            <div class="product-card">
                 <h2>Elevate & Electronics</h2>
-                <div class="box-image" style="background-image: url('image2.jpg');"></div>
+                <img src="image2.jpg" alt="Electronics">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Top Fashion Category Clothes</h2>
-                <div class="box-image" style="background-image: url('image3.webp');"></div>
+            <div class="product-card">
+                <h2>Top Fashion Category</h2>
+                <img src="image3.webp" alt="Fashion">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Grilling Accessories Products</h2>
-                <div class="box-image" style="background-image: url('image4.jpg');"></div>
+            <div class="product-card">
+                <h2>Grilling Accessories</h2>
+                <img src="image4.jpg" alt="Grilling accessories">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Repair Tool Set</h2>
-                <div class="box-image" style="background-image: url('image5.jpg');"></div>
+            <div class="product-card">
+                <h2>Home & Kitchen</h2>
+                <img src="image5.jpg" alt="Home and kitchen">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Beauty Skincare Makeup Products</h2>
-                <div class="box-image" style="background-image: url('image6.webp');"></div>
+            <div class="product-card">
+                <h2>Beauty Products</h2>
+                <img src="image6.webp" alt="Beauty products">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Kitchen Appliances Products</h2>
-                <div class="box-image" style="background-image: url('image7.jpg');"></div>
+            <div class="product-card">
+                <h2>Fashion & Clothing</h2>
+                <img src="image7.jpg" alt="Fashion and clothing">
                 <p>See more</p>
             </div>
-        </div>
 
-        <div class="box">
-            <div class="box-content">
-                <h2>Modern Furniture Living Room</h2>
-                <div class="box-image" style="background-image: url('image8.jpg');"></div>
+            <div class="product-card">
+                <h2>Daily Essentials</h2>
+                <img src="image8.jpg" alt="Daily essentials">
                 <p>See more</p>
             </div>
-        </div>
 
+        </section>
     </main>
-
 
     <!-- FOOTER -->
     <footer>
-
-        <div class="foot-panel">
-            Back to Top
+        <div class="back-top">Back to top</div>
+        <div class="footer-content">
+            <h3>Amazon Clone</h3>
+            <p>Created using HTML and CSS</p>
         </div>
-
-        <div class="foot-panel2">
-
-            <ul>
-                <p>Get to know us</p>
-                <a>Careers</a>
-                <a>Blog</a>
-                <a>About Amazon</a>
-                <a>Investor Relations</a>
-                <a>Amazon Devices</a>
-                <a>Amazon Science</a>
-            </ul>
-
-            <ul>
-                <p>Make Money with Us</p>
-                <a>Sell products on Amazon</a>
-                <a>Sell apps on Amazon</a>
-                <a>Become an Affiliate</a>
-                <a>Advertise Your Products</a>
-                <a>Self-Publish with Us</a>
-                <a>Host an Amazon Hub</a>
-                <a>See More</a>
-            </ul>
-
-            <ul>
-                <p>Amazon Payment Products</p>
-                <a>Amazon Business Card</a>
-                <a>Shop with Points</a>
-                <a>Reload Your Balance</a>
-                <a>Amazon Currency Converter</a>
-            </ul>
-
-            <ul>
-                <p>Let Us Help You</p>
-                <a>Your Account</a>
-                <a>Your Orders</a>
-                <a>Shipping Rates and Policies</a>
-                <a>Returns and Replacement</a>
-                <a>Manage Your Content and Devices</a>
-                <a>Amazon Assistant</a>
-                <a>Help</a>
-            </ul>
-
-        </div>
-
-        <div class="foot-panel3">
-            <div class="logo"></div>
-        </div>
-
-        <div class="foot-panel4">
-
-            <div class="pages">
-                <a>Conditions of Use</a>
-                <a>Privacy Notice</a>
-                <a>Your Ads Privacy Choices</a>
-            </div>
-
-            <div class="copyright">
-                <i class="fa-regular fa-copyright"></i>
-                1996-2023, Amazon.com, Inc. or its affiliates
-            </div>
-
-        </div>
-
     </footer>
 
 </body>
